@@ -1,1 +1,3 @@
-git check-ignore -v addressbook.pkl
+addressbook.pkl
+addressbook.pkl.tmp
+.idea/
