@@ -7,5 +7,8 @@
 - Якщо існують, то усі необхідні залежності проекту вказані та зафіксовані у файлі залежностей Pipfile (немае)
 
 ## Launch
+
+```bash
 pipenv install
 pipenv run python main.py
+```
